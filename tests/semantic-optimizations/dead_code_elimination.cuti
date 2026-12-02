@@ -1,0 +1,26 @@
+var f := func() is
+    if false then
+        print "dead-if"
+    else
+        print "kept"
+    end
+
+    while false loop
+        print "dead-while"
+    end
+
+    return 7
+    print "dead-return"
+end
+
+print f()
+
+loop
+    exit
+    print "dead-exit"
+end
+
+/* Expected output:
+kept
+7
+*/

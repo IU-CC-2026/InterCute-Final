@@ -1,0 +1,5 @@
+// Checks that exit is rejected outside a loop.
+exit
+
+// Expected result: Semantic Error
+// Message: Cannot use exit outside a loop

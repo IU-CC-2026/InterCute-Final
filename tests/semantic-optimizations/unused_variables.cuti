@@ -1,0 +1,15 @@
+var kept := 10, unused_number := 20
+var unused_text := "unused"
+
+var make_value := func() is
+    print "initializer ran"
+    return 7
+end
+
+var unused_result := make_value()
+print kept
+
+/* Expected output:
+initializer ran
+10
+*/

@@ -1,0 +1,6 @@
+a
+b
+10
+hello
+1.5
+true

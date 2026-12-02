@@ -1,0 +1,5 @@
+// Checks that return is rejected outside a function.
+return 1
+
+// Expected result: Semantic Error
+// Message: Cannot use return outside a function
